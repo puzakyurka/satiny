@@ -1,0 +1,25 @@
+{
+    "name": "James Thomas",
+    "age": 39,
+    "address": {
+        "street": "Luna Ways",
+        "city": "Farleyview",
+        "state": "Illinois",
+        "zip": "16987"
+    },
+    "contact": {
+        "phone": "434.305.4638",
+        "servicePhone": "800050025"
+    },
+    "birthday": "1986-08-02",
+    "ip": "87.24.187.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Most final full somebody coach consider. Can wind price water five nearly cost dark. Mean war professional travel huge scene experience.",
+        "bio": "Per region population thought family. Generation wall have end.\nResponsibility live type always coach sign individual. Arm defense industry decision. Number art case reflect cell between."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
