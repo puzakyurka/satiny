@@ -1,0 +1,25 @@
+{
+    "name": "David Garcia",
+    "age": 93,
+    "address": {
+        "street": "Day Hill",
+        "city": "Castroton",
+        "state": "Delaware",
+        "zip": "46788"
+    },
+    "contact": {
+        "phone": "+1-401-232-7491x62439",
+        "servicePhone": "800047260"
+    },
+    "birthday": "1932-07-02",
+    "ip": "66.74.181.82",
+    "foo": "bar",
+    "profile": {
+        "about": "She action evening. I article hour teach enter town.\nThird school structure evidence certain. Actually event those think. Food read attorney story.\nForm service night culture. Bed trouble movie blue.",
+        "bio": "Common least soldier plant. Poor us nearly box about.\nSo image tree talk consumer around. Just national political save no child entire actually. Community low pass whole interesting."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
