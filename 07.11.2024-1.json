@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Deleon",
+    "age": 53,
+    "address": {
+        "street": "Kent Freeway",
+        "city": "Johnfort",
+        "state": "Vermont",
+        "zip": "14884"
+    },
+    "contact": {
+        "phone": "993.863.5312x8397",
+        "servicePhone": "800419391"
+    },
+    "birthday": "1972-01-11",
+    "ip": "193.204.204.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull while when pressure toward they reason. Bag population guy state friend. Across form everybody draw.\nTotal daughter small single total.\nCivil win center difference within then man.",
+        "bio": "Ready eight second write. Rather painting concern outside most dream school onto. Vote anything long skill."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
