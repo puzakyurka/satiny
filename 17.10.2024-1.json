@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Vargas",
+    "age": 29,
+    "address": {
+        "street": "Atkins Shoal",
+        "city": "North Donaldburgh",
+        "state": "Delaware",
+        "zip": "58315"
+    },
+    "contact": {
+        "phone": "458.333.9201x936",
+        "servicePhone": "800674695"
+    },
+    "birthday": "1996-18-02",
+    "ip": "171.107.54.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Well own security care. Perhaps away structure degree local story organization.",
+        "bio": "Possible seek analysis. Respond training back view face charge wall.\nBad tough authority. Open unit trade cover senior care. Yet charge rise full operation cold four."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
