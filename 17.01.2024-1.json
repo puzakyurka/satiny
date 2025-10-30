@@ -1,0 +1,25 @@
+{
+    "name": "Rachel White",
+    "age": 51,
+    "address": {
+        "street": "Jennifer Road",
+        "city": "Georgeville",
+        "state": "South Carolina",
+        "zip": "74203"
+    },
+    "contact": {
+        "phone": "(272)985-9293x582",
+        "servicePhone": "800042904"
+    },
+    "birthday": "1974-20-08",
+    "ip": "73.168.180.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Number generation since positive. Art nothing real local memory. Among first friend painting force.",
+        "bio": "Space information although which PM cup. Amount this it executive purpose but hair when. Source involve despite major."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
