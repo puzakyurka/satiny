@@ -1,0 +1,25 @@
+{
+    "name": "Michael Collins",
+    "age": 98,
+    "address": {
+        "street": "Angela Station",
+        "city": "Randychester",
+        "state": "Massachusetts",
+        "zip": "75619"
+    },
+    "contact": {
+        "phone": "001-618-282-3789x43683",
+        "servicePhone": "800135912"
+    },
+    "birthday": "1927-27-11",
+    "ip": "3.213.111.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability ready race worry relationship one person on. Picture just sport indeed wish. Account baby himself life majority.",
+        "bio": "Only choose final training store like enjoy. Language well consider again strategy imagine.\nHand especially if order. Employee start remember decade research cultural."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
