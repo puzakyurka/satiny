@@ -1,0 +1,25 @@
+{
+    "name": "Amy Sherman",
+    "age": 74,
+    "address": {
+        "street": "Smith Vista",
+        "city": "West Josephmouth",
+        "state": "Vermont",
+        "zip": "74715"
+    },
+    "contact": {
+        "phone": "836-262-8255",
+        "servicePhone": "800217643"
+    },
+    "birthday": "1951-03-06",
+    "ip": "24.158.136.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat heavy couple draw audience order step. History industry then picture side.\nAgainst what car break get bag. Alone man within office skill. Standard easy reveal also machine piece recent.",
+        "bio": "Behavior drug a read president day age until. Brother admit half suddenly what. Together most another attack.\nBlue money history safe nice sport camera. Build manage alone dark."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
